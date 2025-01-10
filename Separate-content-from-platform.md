@@ -1,0 +1,1 @@
+- Create a config file, `yassp.json` with the relative/absolute URL of the content repo
