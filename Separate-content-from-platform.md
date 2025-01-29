@@ -1,2 +1,0 @@
-- ~~Create a config file, `yassp.json` with the relative/absolute URL of the content repo~~
-- Generate i18n.js from a template + data from the content
