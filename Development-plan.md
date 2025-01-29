@@ -1,1 +1,0 @@
-<a href="Separate content from platform">Separate content from platform</a>
