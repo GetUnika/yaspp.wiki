@@ -1,0 +1,1 @@
+You can optionally direct Yaspp to copy your assets to the `public/assets` folder, so you can reference local media, load your JSON files etc.
