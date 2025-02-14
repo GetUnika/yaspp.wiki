@@ -1,0 +1,1 @@
+The UI and some of the content in a Yaspp site is localized using dictionaries provided by the platform and by you.
