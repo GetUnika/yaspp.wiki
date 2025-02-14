@@ -1,6 +1,6 @@
-Home
-- [[Project Configuration|Project configuration]]
-  - [[Content Configuration|Content configuration]]
-  - [[Locale Configuration|Locale configuration]]
-  - [[Style Configuration|Style configuration]]
-  - [[Assets Configuration|Assets configuration]]
+[[Yaspp Wiki Home|Home]]
+- [[Project configuration|Project Configuration]]
+  - [[Content configuration|Content Configuration]]
+  - [[Locale configuration|Locale Configuration]]
+  - [[Style configuration|Style Configuration]]
+  - [[Assets configuration|Assets Configuration]]
