@@ -1,6 +1,6 @@
 Home
-- Project configuration
-  - Content Configuration
-  - Locale Configuration  
-  - Style Configuration
-  - Assets Configuration
+- [[Project Configuration|Project configuration]]
+  - [[Content Configuration|Content configuration]]
+  - [[Locale Configuration|Locale configuration]]
+  - [[Style Configuration|Style configuration]]
+  - [[Assets Configuration|Assets configuration]]
