@@ -4,3 +4,4 @@
   - [[Locale configuration|Locale Configuration]]
   - [[Style configuration|Style Configuration]]
   - [[Assets configuration|Assets Configuration]]
+- [[Development Setup | Setup]]
